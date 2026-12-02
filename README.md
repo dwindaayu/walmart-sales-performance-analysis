@@ -134,6 +134,13 @@ These results do not establish causal relationships.
 - [Project Presentation (PDF)](Walmart_Sales/Walmart_Sales_Presentation.pdf)
 - [Dashboard Preview](Walmart_Sales/Walmart_Sales.jpg)
 
-## Project Scope
+## Data Source
+**Source:** (https://www.kaggle.com/datasets/mikhail1681/walmart-sales/data)
 
-This analysis uses historical, store-level weekly sales data. Findings describe observed patterns and associations rather than causal effects or future sales forecasts.
+## Author
+
+**Dwinda Ayu Prihantini**  
+Data Analytics Portfolio Project  
+**GitHub:** [@dwindaayu](https://github.com/dwindaayu)
+
+This project was developed for portfolio and educational purposes to demonstrate data preparation, business intelligence reporting, and data-driven decision-making.
